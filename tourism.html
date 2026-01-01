@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="tourism.css">
+</head>
+
+<body>
+    <div id="sectionHome">
+        <div class="bg-container d-flex flex-column justify-content-end">
+            <div class='tourism-card'>
+                <h1>Tourism</h1>
+                <p>Plan your Trip</p>
+                <button class="button" onclick="display('sectionFavouriatesection')">Get Started</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="sectionFavouriatesection">
+        <div class="favourite-places-bg-container">
+            <h1 class="Favourite-heading">Favourite Places</h1>
+
+
+            <div class="Favourite-place-card-container d-flex flex-row justify-content-end" onclick="display('sectionTajMahalDetailedView')">
+                <div>
+                    <h1 class="Favourite-places-card-heading">Taj Mahal</h1>
+                    <p class="Favourite-places-card-description">if there was just one symbol to represent all of India,It would be the Taj Mahal</p>
+                </div>
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tajmahal-img.png" class="Favourite-places-card-image" />
+            </div>
+
+
+            <div class="Favourite-place-card-container d-flex flex-row justify-content-end" onclick="display('sectionvaranasiDetailedView')">
+                <div>
+                    <h1 class="Favourite-places-card-heading">Varanasi</h1>
+                    <p class="Favourite-places-card-description">One of the world’s oldest living cities, renowned for spirituality and Ganga Aarti</p>
+                </div>
+                <img src="https://tse1.mm.bing.net/th/id/OIP.uSVXV2lshcnQHHGNJ5mgOQHaEK?pid=Api&P=0&h=180" class="Favourite-places-card-image" />
+            </div>
+
+
+            <div class="Favourite-place-card-container d-flex flex-row justify-content-end" onclick="display('sectionayodhyaDetailedView')">
+                <div>
+                    <h1 class="Favourite-places-card-heading">Ayodhya</h1>
+                    <p class="Favourite-places-card-description">The sacred birthplace of Lord Rama and a major Hindu pilgrimage center</p>
+                </div>
+                <img src="https://img.freepik.com/premium-photo/beautiful-cinematic-shot-ram-mandir-ayodhya_849906-13668.jpg?w=2000" class="Favourite-places-card-image" />
+            </div>
+
+
+            <div class="Favourite-place-card-container d-flex flex-row justify-content-end" onclick="display('sectiongoldentempleDetailedView')">
+                <div>
+                    <h1 class="Favourite-places-card-heading">Golden Temple</h1>
+                    <p class="Favourite-places-card-description">The holiest Sikh shrine, symbolizing peace, equality, and spiritual harmony</p>
+                </div>
+                <img src="https://tse4.mm.bing.net/th/id/OIP.hPGFRSHC1WMDrwX5rRqHwQHaE8?pid=Api&P=0&h=180" class="Favourite-places-card-image" />
+            </div>
+
+
+            <div class="Favourite-place-card-container d-flex flex-row justify-content-end" onclick="display('sectionqutabminarDetailedView')">
+                <div>
+                    <h1 class="Favourite-places-card-heading">Qutab Minar</h1>
+                    <p class="Favourite-places-card-description">A UNESCO World Heritage Site and the tallest brick minaret in the world.</p>
+                </div>
+                <img src="https://tse4.mm.bing.net/th/id/OIP.1jYb9gR00L69AWPfX-nTXQHaGt?pid=Api&P=0&h=180" class="Favourite-places-card-image" />
+            </div>
+            <button class="btn btn-dark" onclick="display('sectionHome')">
+                Go Back
+            </button>
+        </div>
+    </div>
+
+    <div id="sectionTajMahalDetailedView">
+        <div class="detailed-view-bg-container">
+            <h1 class="detailed-view-heading">Detailed View</h1>
+            <div class="detailed-view-card-container">
+                <div id="carouselExampleIndicators1" class="carousel slide" data-ride="carousel">
+                    <ol class="carousel-indicators">
+                        <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                    </ol>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tajmahal-c1-img.png" class="d-block w-100" alt="..." />
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tajmahal-c2-img.png" class="d-block w-100" alt="..." />
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/tajmahal-c3-img.png" class="d-block w-100" alt="..." />
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carouselExampleIndicators1" role="button" data-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Previous</span>
+                    </a>
+                    <a class="carousel-control-next" href="#carouselExampleIndicators1" role="button" data-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Next</span>
+                    </a>
+                </div>
+                <div class="detailed-view-card-text-container">
+                    <h1 class="detailed-view-card-heading">Taj Mahal</h1>
+                    <p class="detailed-view-paragraph">Taj Mahal is a magnificent white-marble mausoleum located in Agra,
+                        India, built by Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal.
+                        Renowned for its perfect symmetry, intricate marble inlay work, and serene gardens,
+                        it stands as a symbol of eternal love.
+                        The monument reflects changing hues with daylight and is recognized as a UNESCO World Heritage Site and one of the New Seven Wonders of the World.
+                        Taj Mahal is a world-famous monument in Agra, India, admired for its stunning white-marble beauty and peaceful surroundings.
+                        Built as a symbol of love, it attracts tourists for its grand architecture, detailed carvings, and scenic gardens.
+                        Visiting the Taj Mahal offers a memorable experience of history, art, and romance in one iconic destination.</p>
+                </div>
+            </div>
+            <button class="btn btn-dark" onclick="display('sectionFavouriatesection')">
+                Back
+            </button>
+        </div>
+    </div>
+
+    <div id="sectionvaranasiDetailedView">
+        <div class="detailed-view-bg-container">
+            <h1 class="detailed-view-heading">
+                Detailed View
+            </h1>
+            <div class="detailed-view-card-container">
+                <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                    <ol class="carousel-indicators">
+                        <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                    </ol>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://as2.ftcdn.net/v2/jpg/04/08/25/05/1000_F_408250543_MVaEVGeWxb4FiFy7mEGKj8nfYkwoAZON.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://wallpapercave.com/wp/wp6612913.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://images.lonelyplanetitalia.it/uploads/gettyrf-827065008?q=80&p=slider&s=5595667a6e1e401506daa05413bd405b" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Previous</span>
+                    </a>
+                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Next</span>
+                    </a>
+                </div>
+                <div class="detailed-view-card-text-container">
+                    <h1 class="detailed-view-card-heading">Varanasi</h1>
+                    <p class="detailed-view-paragraph">Varanasi is one of the world’s oldest continuously inhabited cities and holds immense spiritual, cultural, and historical importance in India.
+                        Situated on the banks of the sacred River Ganga, the city is renowned for its ghats, where pilgrims perform daily rituals, prayers, and cremation ceremonies believed to lead to moksha (liberation). Varanasi is a major center of Hinduism and is home to the famous Kashi Vishwanath Temple, one of the twelve Jyotirlingas of Lord Shiva.
+                        The evening Ganga Aarti at Dashashwamedh Ghat is a powerful and mesmerizing ritual that attracts tourists from around the world. Beyond spirituality,
+                        the city is known for its Banarasi silk sarees, classical music, Sanskrit learning, and ancient universities. N
+                        earby Sarnath adds Buddhist significance, as it is where Lord Buddha delivered his first sermon.</p>
+                </div>
+            </div>
+            <button class="btn btn-dark" onclick="display('sectionFavouriatesection')">
+                Back
+            </button>
+        </div>
+    </div>
+
+    <div id="sectionayodhyaDetailedView">
+        <div class="detailed-view-bg-container">
+            <h1 class="detailed-view-heading">
+                Detailed View
+            </h1>
+            <div class="detailed-view-card-container">
+                <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                    <ol class="carousel-indicators">
+                        <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                    </ol>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.XWOMEMIeRTNCEFmX4zYlOgHaE8?pid=Api&P=0&h=180" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://img.freepik.com/premium-photo/beautiful-cinematic-shot-ram-mandir-ayodhya_849906-13655.jpg?w=1060" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.2ufir_EuacJKm45C-a-OiwHaE8?pid=Api&P=0&h=180" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Previous</span>
+                    </a>
+                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Next</span>
+                    </a>
+                </div>
+                <div class="detailed-view-card-text-container">
+                    <h1 class="detailed-view-card-heading">Ayodhya</h1>
+                    <p class="detailed-view-paragraph">Ayodhya is one of the most sacred and ancient cities of
+                        India, deeply rooted in religious, cultural, and historical significance.
+                        Located on the banks of the holy River Sarayu in Uttar Pradesh, Ayodhya is believed to be the birthplace of Lord Rama and is closely associated with the epic Ramayana.
+                        It is considered one of the seven most important pilgrimage cities (Sapta Puri) in Hinduism.
+                        The magnificent Ram Mandir stands as a major symbol of faith and devotion, attracting millions of devotees from across the country.
+                        Ayodhya is also home to renowned temples such as Hanuman Garhi and Kanak Bhawan.
+                        The river ghats are used for sacred rituals, prayers, and festivals. Celebrations like Ram Navami and Diwali are observed with great devotion and grandeur.
+                        The city reflects values of dharma, righteousness, and spiritual harmony. Today, Ayodhya beautifully blends its ancient heritage with modern development, offering pilgrims peace, devotion, and cultural richness.</p>
+                </div>
+            </div>
+            <button class="btn btn-dark" onclick="display('sectionFavouriatesection')">
+                Back
+            </button>
+        </div>
+    </div>
+
+    <div id="sectiongoldentempleDetailedView">
+        <div class="detailed-view-bg-container">
+            <h1 class="detailed-view-heading">
+                Detailed View
+            </h1>
+            <div class="detailed-view-card-container">
+                <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                    <ol class="carousel-indicators">
+                        <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                    </ol>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/1200px-The_Golden_Temple_of_Amrithsar_7.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://assets.cntraveller.in/photos/6368e177a788c013ce0f6c13/4%3A3/w_1440%2Ch_1080%2Cc_limit/golden-temple-lead.jpg" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://www.goldentempleamritsar.org/high-resolution-images/famous-temples/golden-temple/amritsar-sarovar.jpg" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Previous</span>
+                    </a>
+                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Next</span>
+                    </a>
+                </div>
+                <div class="detailed-view-card-text-container">
+                    <h1 class="detailed-view-card-heading">Golden Temple</h1>
+                    <p class="detailed-view-paragraph">Golden Temple, also known as Harmandir Sahib, is the holiest shrine of Sikhism and is located in Amritsar, Punjab. Built in the 16th century by Guru Arjan Dev Ji, the temple symbolizes equality, humility, and devotion. The sacred Sarovar (holy tank) surrounding the temple is believed to have spiritual healing powers. The Golden Temple is famous for its stunning golden architecture and peaceful atmosphere. One of its unique features is the Langar, a free community kitchen that serves meals to thousands of people daily, regardless of caste, religion, or background. The temple is open to people of all faiths and welcomes millions of visitors every year. The Golden Temple stands as a powerful symbol of unity, service, and spiritual harmony.</p>
+                </div>
+            </div>
+            <button class="btn btn-dark" onclick="display('sectionFavouriatesection')">
+                Back
+            </button>
+        </div>
+    </div>
+
+    <div id="sectionqutabminarDetailedView">
+        <div class="detailed-view-bg-container">
+            <h1 class="detailed-view-heading">
+                Detailed View
+            </h1>
+            <div class="detailed-view-card-container">
+                <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+                    <ol class="carousel-indicators">
+                        <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+                        <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+                    </ol>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.QOiIJE32xjxoJcRipDoP7gHaEe?pid=Api&P=0&h=180" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.jXIMPm_o6ueNmmhnzMvgCQHaE8?pid=Api&P=0&h=180" class="d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.lRn2acQHThOqdli2Kjs_OQHaEn?pid=Api&P=0&h=180" class="d-block w-100" alt="...">
+                        </div>
+                    </div>
+                    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Previous</span>
+                    </a>
+                    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Next</span>
+                    </a>
+                </div>
+                <div class="detailed-view-card-text-container">
+                    <h1 class="detailed-view-card-heading">Qutab Minar</h1>
+                    <p class="detailed-view-paragraph">Qutub Minar is a historic monument located in Delhi and is one of the finest examples of Indo-Islamic architecture
+                        in India. Built in the early 13th century by Qutb-ud-din Aibak and later completed by his successors,
+                        it stands at a height of about 73 meters. The tower was constructed to celebrate the establishment of Muslim rule in India.
+                        Made of red sandstone and marble, Qutub Minar is decorated with intricate carvings, verses from the Quran, and geometric designs.
+                        It has five distinct storeys, each marked by a projecting balcony.
+                        The monument is part of the Qutub Complex, which includes ancient structures like the Iron Pillar. The Iron Pillar is famous for its rust-resistant composition.
+                        Qutub Minar reflects the architectural brilliance of medieval India. It also highlights the fusion of Indian and Islamic art styles.
+                        The monument has survived earthquakes and restorations over centuries. It attracts tourists, historians, and architecture lovers from around the world. Qutub Minar was declared a UNESCO World Heritage Site.
+                        The site offers deep insight into India’s rich historical past. Today, Qutub Minar stands as a proud symbol of India’s cultural and architecture Images</p>
+                </div>
+            </div>
+            <button class="btn btn-dark" onclick="display('sectionFavouriatesection')">
+                Back
+            </button>
+        </div>
+    </div>
+    <script type="text/javascript" src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/js/ccbp-ui-kit.js"></script>
+</body>
+
+</html>
